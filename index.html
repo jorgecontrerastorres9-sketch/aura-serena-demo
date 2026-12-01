@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Aura Serena | Terapias Holísticas y Equilibrio Interior</title>
+  <meta name="description" content="Acompañamiento holístico, Reiki, Sonoterapia y Terapia Floral. Un espacio sereno para reconectar con tu equilibrio emocional y energético." />
+
+  <!-- Tipografías: Fraunces (editorial con carácter) + Plus Jakarta Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;1,9..144,400&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+
+  <!-- Favicon SVG -->
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><circle cx=%2250%22 cy=%2250%22 r=%2246%22 fill=%22%233d5245%22/><circle cx=%2250%22 cy=%2250%22 r=%2218%22 fill=%22%23c89b6e%22/></svg>">
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- Barra de progreso de lectura -->
+  <div class="scroll-progress" id="scrollProgress"></div>
+
+  <!-- Header transparente que toma fondo al hacer scroll -->
+  <header class="header" id="header">
+    <div class="container nav-container">
+      <a href="#inicio" class="logo">Aura <span>Serena</span></a>
+
+      <button class="menu-toggle" id="menuToggle" aria-label="Abrir menú">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <nav class="nav" id="navMenu">
+        <ul class="nav-list">
+          <li><a href="#esencia" class="nav-link">Esencia</a></li>
+          <li><a href="#sesiones" class="nav-link">Sesiones</a></li>
+          <li><a href="#experiencia" class="nav-link">Experiencia</a></li>
+          <li><a href="#historias" class="nav-link">Testimonios</a></li>
+          <li><a href="#reserva" class="btn btn-nav">Agendar sesión</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero Editorial -->
+  <section class="hero" id="inicio">
+    <div class="container hero-grid">
+      <div class="hero-content reveal">
+        <span class="kicker">Bienestar Consciente · Presencial y Online</span>
+        <h1>Vuelve a tu centro,<br><em>respira con calma</em></h1>
+        <p class="hero-lead">
+          Acompaño procesos de liberación emocional, alivio del estrés y claridad interior a través de terapias holísticas integrales, en un espacio cálido y confidencial.
+        </p>
+
+        <div class="hero-cta-group">
+          <a href="#reserva" class="btn btn-primary">Reservar mi sesión</a>
+          <a href="#sesiones" class="btn btn-text">Explorar terapias →</a>
+        </div>
+
+        <div class="hero-meta">
+          <div class="meta-item">
+            <strong>+450</strong>
+            <span>procesos acompañados</span>
+          </div>
+          <div class="divider-v"></div>
+          <div class="meta-item">
+            <strong>60 a 75 min</strong>
+            <span>dedicación plena</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-visual reveal">
+        <div class="arch-frame">
+          <img src="https://images.unsplash.com/photo-1515377905703-c4788e51af15?auto=format&fit=crop&w=900&q=85" alt="Espacio terapéutico cálido con luz natural y elementos orgánicos" />
+        </div>
+        <div class="floating-quote">
+          <p>"Sanar no es forzar el cambio, sino crear el espacio para que lo que necesita ordenarse encuentre su cauce."</p>
+          <span>— Valeria Castellanos</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Franja de enfoque / Esencia -->
+  <section class="section essence" id="esencia">
+    <div class="container essence-grid">
+      <div class="essence-photo reveal">
+        <img src="https://images.unsplash.com/photo-1545205597-3d9d02c29597?auto=format&fit=crop&w=800&q=85" alt="Práctica consciente y armonización energética" />
+      </div>
+
+      <div class="essence-text reveal">
+        <span class="kicker">Sobre mí y mi enfoque</span>
+        <h2>Un acompañamiento humano, sereno y sin fórmulas rígidas</h2>
+        <p>
+          Soy <strong>Valeria Castellanos</strong>, terapeuta holística formada en Reiki Usui, Terapia Floral y técnicas de regulación somática y respiratoria.
+        </p>
+        <p>
+          Creo en una mirada integral donde el cuerpo, las emociones y la energía conversan. Cada encuentro se adapta a cómo llegas hoy, respetando tus tiempos y brindándote herramientas concretas para tu vida cotidiana.
+        </p>
+
+        <div class="pillars">
+          <div class="pillar">
+            <h4>Escucha profunda</h4>
+            <p>Un espacio cuidado donde puedes hablar con libertad y sin juicios.</p>
+          </div>
+          <div class="pillar">
+            <h4>Criterio y ética</h4>
+            <p>Acompañamiento claro y respetuoso, con límites saludables.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Sesiones / Terapias con filtro por modalidad -->
+  <section class="section sessions" id="sesiones">
+    <div class="container">
+      <div class="section-top reveal">
+        <span class="kicker">Carta de Terapias</span>
+        <h2>Sesiones pensadas para tu momento actual</h2>
+        <p>Filtra según la modalidad que prefieras o escríbeme si deseas que te recomiende cuál se ajusta mejor a ti.</p>
+
+        <div class="mode-filter" role="group" aria-label="Filtrar por modalidad">
+          <button class="mode-btn active" data-mode="all">Todas las sesiones</button>
+          <button class="mode-btn" data-mode="online">Online (Videollamada)</button>
+          <button class="mode-btn" data-mode="presencial">Presencial</button>
+        </div>
+      </div>
+
+      <div class="sessions-grid">
+        <article class="session-card reveal" data-modes="online presencial">
+          <div class="session-top">
+            <span class="session-badge">60 min · Online y Presencial</span>
+            <span class="session-price">$45 USD</span>
+          </div>
+          <h3>Reiki y Equilibrio Energético</h3>
+          <p>Sesión orientada a disolver tensiones acumuladas, calmar el sistema nervioso y restaurar la sensación de vitalidad y ligereza.</p>
+          <ul class="session-benefits">
+            <li>Ideal ante estrés sostenido, agotamiento o insomnio</li>
+            <li>Incluye cierre y devolución de sensaciones</li>
+          </ul>
+          <button type="button" class="btn btn-card select-session" data-session="Reiki y Equilibrio Energético ($45 USD)">
+            Seleccionar esta sesión
+          </button>
+        </article>
+
+        <article class="session-card featured-card reveal" data-modes="online presencial">
+          <div class="ribbon">Más elegida</div>
+          <div class="session-top">
+            <span class="session-badge">75 min · Online y Presencial</span>
+            <span class="session-price">$55 USD</span>
+          </div>
+          <h3>Lectura Energética y Guía Emocional</h3>
+          <p>Un encuentro profundo para destrabar patrones repetitivos, tomar decisiones con mayor claridad y resignificar etapas de cambio.</p>
+          <ul class="session-benefits">
+            <li>Ideal en transiciones, duelos o bloqueos creativos</li>
+            <li>Plan de prácticas simples para las semanas siguientes</li>
+          </ul>
+          <button type="button" class="btn btn-primary btn-card select-session" data-session="Lectura Energética y Guía Emocional ($55 USD)">
+            Seleccionar esta sesión
+          </button>
+        </article>
+
+        <article class="session-card reveal" data-modes="online">
+          <div class="session-top">
+            <span class="session-badge">50 min · Exclusivo Online</span>
+            <span class="session-price">$40 USD</span>
+          </div>
+          <h3>Acompañamiento Floral y Respiración</h3>
+          <p>Enfoque suave para armonizar estados emocionales intensos como ansiedad, indecisión o sobrecarga mental desde la comodidad de tu hogar.</p>
+          <ul class="session-benefits">
+            <li>Fórmula floral personalizada + guía respiratoria</li>
+            <li>Seguimiento breve por mensaje a los 15 días</li>
+          </ul>
+          <button type="button" class="btn btn-card select-session" data-session="Acompañamiento Floral y Respiración ($40 USD)">
+            Seleccionar esta sesión
+          </button>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Experiencia / Cómo se vive una sesión -->
+  <section class="section experience" id="experiencia">
+    <div class="container">
+      <div class="section-top reveal">
+        <span class="kicker">El Proceso</span>
+        <h2>Así se siente transitar una sesión</h2>
+      </div>
+
+      <div class="timeline">
+        <div class="timeline-step reveal">
+          <span class="step-dot">01</span>
+          <h3>Llegada y pausa</h3>
+          <p>Dejamos atrás el ruido del día con unos minutos de respiración consciente para anclarte al presente.</p>
+        </div>
+        <div class="timeline-step reveal">
+          <span class="step-dot">02</span>
+          <h3>Diálogo y enfoque</h3>
+          <p>Conversamos sobre lo que traes hoy, qué necesitas soltar y cuál es el propósito del encuentro.</p>
+        </div>
+        <div class="timeline-step reveal">
+          <span class="step-dot">03</span>
+          <h3>Práctica terapéutica</h3>
+          <p>Realizamos el trabajo energético, floral o de introspección en un clima de calma y contención.</p>
+        </div>
+        <div class="timeline-step reveal">
+          <span class="step-dot">04</span>
+          <h3>Integración</h3>
+          <p>Cerramos suavemente y te llevas una pauta sencilla para acompañar el proceso en los días posteriores.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Testimonios -->
+  <section class="section stories" id="historias">
+    <div class="container">
+      <div class="section-top reveal">
+        <span class="kicker">Voces de Consultantes</span>
+        <h2>Cambios reales, vividos a su propio ritmo</h2>
+      </div>
+
+      <div class="stories-grid">
+        <article class="story-card reveal">
+          <div class="stars">★★★★★</div>
+          <p>"Llegué con la cabeza a mil y sin poder descansar bien. La calidez de Valeria hace que bajes la guardia desde el primer minuto. Sentí un alivio enorme que se mantuvo durante semanas."</p>
+          <div class="author">
+            <strong>Camila Herrera</strong>
+            <span>Sesión de Reiki · Modalidad Online</span>
+          </div>
+        </article>
+
+        <article class="story-card reveal">
+          <div class="stars">★★★★★</div>
+          <p>"Estaba frente a un cambio laboral muy importante y paralizada por las dudas. La sesión de guía emocional me ayudó a ordenar prioridades y actuar con mucha más serenidad."</p>
+          <div class="author">
+            <strong>Sofía Benítez</strong>
+            <span>Lectura Energética y Guía · Presencial</span>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Reserva y Contacto -->
+  <section class="section booking" id="reserva">
+    <div class="container booking-grid">
+      <div class="booking-copy reveal">
+        <span class="kicker">Reservas y Consultas</span>
+        <h2>Coordina tu espacio de calma</h2>
+        <p>Completa el formulario con tu disponibilidad y la sesión elegida, o escríbeme directo por WhatsApp si prefieres resolver una duda antes.</p>
+
+        <div class="booking-details">
+          <p><strong>Modalidad:</strong> Videollamada privada (Zoom/Meet) y consultorio con luz natural.</p>
+          <p><strong>Horarios:</strong> Lunes a Sábados de 9:00 a 19:30 hs.</p>
+        </div>
+
+        <a href="https://wa.me/5491100000000?text=Hola%20Valeria,%20quisiera%20consultar%20por%20una%20sesi%C3%B3n%20en%20Aura%20Serena" target="_blank" rel="noopener" class="btn btn-whatsapp">
+          Conversar por WhatsApp
+        </a>
+      </div>
+
+      <form class="booking-form reveal" id="bookingForm">
+        <div class="form-group">
+          <label for="sesionElegida">Sesión seleccionada</label>
+          <input type="text" id="sesionElegida" value="Lectura Energética y Guía Emocional ($55 USD)" required />
+        </div>
+
+        <div class="form-row">
+          <div class="form-group">
+            <label for="nombre">Tu nombre</label>
+            <input type="text" id="nombre" placeholder="Ej. Valentina Paz" required />
+          </div>
+          <div class="form-group">
+            <label for="email">Tu correo</label>
+            <input type="email" id="email" placeholder="valentina@correo.com" required />
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label for="nota">Disponibilidad horaria o comentario</label>
+          <textarea id="nota" rows="3" placeholder="Ej. Prefiero martes o jueves por la tarde, modalidad online..." required></textarea>
+        </div>
+
+        <button type="submit" class="btn btn-primary btn-full">Solicitar turno</button>
+        <p class="booking-feedback" id="bookingFeedback"></p>
+      </form>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <p class="disclaimer">
+        <strong>Nota ética y de bienestar:</strong> Las terapias holísticas son complementarias y promueven el bienestar integral; no sustituyen diagnósticos ni tratamientos médicos o psicológicos profesionales.
+      </p>
+      <div class="footer-base">
+        <span>© 2026 Aura Serena — Valeria Castellanos</span>
+        <span class="credit">Diseño y desarrollo web por <strong>Jeffry Cisneros</strong> · Demo de portafolio</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Botón flotante WhatsApp -->
+  <a href="https://wa.me/5491100000000?text=Hola%20Valeria,%20quisiera%20consultar%20por%20una%20sesi%C3%B3n%20en%20Aura%20Serena" target="_blank" rel="noopener" class="wa-float" aria-label="WhatsApp">
+    <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.1.824z"/></svg>
+  </a>
+
+  <script src="script.js"></script>
+</body>
+</html>
